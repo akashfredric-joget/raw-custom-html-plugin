@@ -1,0 +1,45 @@
+[{
+    title : '@@form.rawcustomhtml.editRawCustomHtml@@',
+    properties : [{
+        name : 'id',
+        label : '@@form.rawcustomhtml.id@@',
+        type : 'textfield',
+        required : 'True',
+        regex_validation : '^[a-zA-Z0-9_]+$',
+        validation_message : '@@form.rawcustomhtml.invalidId@@'
+    },
+    {
+        name : 'value',
+        label : '@@form.rawcustomhtml@@',
+        type : 'codeeditor',
+        mode : 'html'
+    }]
+},
+{
+    title : '@@form.rawcustomhtml.advancedOptions@@',
+    properties : [{
+        name : 'label',
+        label : '@@form.rawcustomhtml.label@@',
+        type : 'textfield',
+        value : ''
+    },
+    {
+        name : 'autoPopulate',
+        label : '@@form.rawcustomhtml.autoPopulate@@',
+        type : 'checkbox',
+        value : 'False',
+        options : [{
+            value : 'true',
+            label : ''
+        }]
+    },
+    {
+        name : 'requiredSanitize',
+        label : '@@form.rawcustomhtml.sanitizeInput@@',
+        type : 'checkbox',
+        options : [{
+            value : 'true',
+            label : ''
+        }]
+    }]
+}]
