@@ -1,5 +1,5 @@
 Manifest-Version: 1.0
-Bnd-LastModified: 1774955421758
+Bnd-LastModified: 1774955688425
 Build-Jdk-Spec: 17
 Bundle-Activator: org.joget.marketplace.Activator
 Bundle-ClassPath: .,dependency/jsoup-1.15.3.jar

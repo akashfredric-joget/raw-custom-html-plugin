@@ -350,7 +350,7 @@ public class RawCustomHTML extends Element implements FormBuilderPaletteElement,
 
     @Override
     public String getLabel() {
-        return "Raw Custom HTML Plugin";
+        return "Raw Custom HTML";
     }
 
     @Override
